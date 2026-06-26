@@ -1,7 +1,7 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import joana from './components/joana.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <joana />
 </template>
